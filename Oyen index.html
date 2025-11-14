@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komik Digital Saya</title>
+    
+    <style>
+        /* Pengaturan dasar untuk body */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8; /* Warna latar belakang halaman */
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Kontainer utama untuk komik */
+        .comic-container {
+            max-width: 900px; /* Lebar maksimum komik */
+            margin: 20px auto; /* Menengahkan kontainer */
+            background-color: #ffffff; /* Latar belakang area komik */
+            border: 3px solid #333; /* Bingkai tebal untuk komik */
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Judul Komik */
+        .comic-title {
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            font-weight: bold;
+            color: #2c3e50;
+            border-bottom: 2px dashed #ccc;
+        }
+
+        /* Grid untuk panel-panel komik */
+        .panel-grid {
+            display: grid;
+            /* Membuat kolom yang responsif.
+             Akan mencoba membuat kolom selebar 300px.
+             'auto-fit' akan menyesuaikan jumlah kolom berdasarkan ruang.
+            */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px; /* Jarak antar panel */
+            padding: 20px;
+        }
+
+        /* Styling untuk satu panel */
+        .panel {
+            border: 2px solid #000; /* Bingkai setiap panel */
+            background-color: #fafafa;
+            padding: 10px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Gambar di dalam panel */
+        .panel img {
+            width: 100%; /* Membuat gambar memenuhi panel */
+            height: auto; /* Menjaga rasio aspek */
+            display: block;
+            border: 1px solid #ddd;
+        }
+
+        /* Teks narasi atau dialog */
+        .panel .caption {
+            text-align: center;
+            padding: 10px 0 5px 0;
+            font-style: italic;
+            font-size: 0.95em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="comic-container">
+        
+        <h1 class="comic-title">Petualangan Si Kucing Oyen</h1>
+
+        <div class="panel-grid">
+            
+            <div class="panel">
+                <img src="https://via.placeholder.com/400x300.png?text=PANEL+1" alt="Panel komik 1">
+                <p class="caption">Suatu pagi yang cerah, Oyen bangun dari tidurnya...</p>
+            </div>
+
+            <div class="panel">
+                <img src="https://via.placeholder.com/400x300.png?text=PANEL+2" alt="Panel komik 2">
+                <p class="caption">"Hmm, perutku lapar!" pikirnya.</p>
+            </div>
+
+            <div class="panel">
+                <img src="https://via.placeholder.com/400x300.png?text=PANEL+3" alt="Panel komik 3">
+                <p class="caption">Ia melihat sebuah mangkuk ikan di meja.</p>
+            </div>
+
+            <div class="panel">
+                <img src="https://via.placeholder.com/400x300.png?text=PANEL+4" alt="Panel komik 4">
+                <p class="caption">"Waktunya beraksi!"</p>
+            </div>
+
+            <div class="panel">
+                <img src="https://via.placeholder.com/400x300.png?text=PANEL+5" alt="Panel komik 5">
+                <p class="caption">...dan dia pun melompat!</p>
+            </div>
+
+            <div class="panel">
+                <img src="https://via.placeholder.com/400x300.png?text=PANEL+6" alt="Panel komik 6">
+                <p class="caption">BERSAMBUNG...</p>
+            </div>
+
+        </div> </div> </body>
+</html>
